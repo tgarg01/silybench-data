@@ -48,6 +48,14 @@ offers:
   fetched_at: '2026-09-25'
   notes: 4B-16B size-tier price (Standard tier)
 - model: Qwen/Qwen3.8-27B
+  provider: PrimeIntellect
+  usd_per_1m_input: 0.027
+  usd_per_1m_output: 0.886
+  quantization: fp8
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2026-11-29'
+- model: Qwen/Qwen3.8-27B
   provider: StreamLake
   usd_per_1m_input: 0.175
   usd_per_1m_output: 1.05
@@ -59,14 +67,6 @@ offers:
   provider: Chutes
   usd_per_1m_input: 0.039
   usd_per_1m_output: 1.25
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2026-11-29'
-- model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
-  usd_per_1m_input: 0.041
-  usd_per_1m_output: 1.342
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
@@ -161,8 +161,8 @@ offers:
   fetched_at: '2026-11-29'
 - model: Qwen/Qwen3.8-27B
   provider: PrimeIntellect
-  usd_per_1m_input: 0.22
-  usd_per_1m_output: 2.017
+  usd_per_1m_input: 0.239
+  usd_per_1m_output: 2.19
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
