@@ -80,6 +80,14 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-04'
 - model: Qwen/Qwen3.8-27B
+  provider: PrimeIntellect
+  usd_per_1m_input: 0.045
+  usd_per_1m_output: 1.457
+  quantization: fp8
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2026-12-04'
+- model: Qwen/Qwen3.8-27B
   provider: Cerebras
   usd_per_1m_input: 0.99
   usd_per_1m_output: 1.49
@@ -107,14 +115,6 @@ offers:
   provider: Reka
   usd_per_1m_input: 0.2
   usd_per_1m_output: 1.5
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2026-12-04'
-- model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
-  usd_per_1m_input: 0.047
-  usd_per_1m_output: 1.517
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
