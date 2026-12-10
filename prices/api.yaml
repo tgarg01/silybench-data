@@ -56,6 +56,14 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-10'
 - model: Qwen/Qwen3.8-27B
+  provider: Chutes
+  usd_per_1m_input: 0.034
+  usd_per_1m_output: 1.25
+  quantization: fp8
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2026-12-10'
+- model: Qwen/Qwen3.8-27B
   provider: Near AI
   usd_per_1m_input: 0.04
   usd_per_1m_output: 1.35
@@ -67,14 +75,6 @@ offers:
   provider: Tenstorrent
   usd_per_1m_input: 0.13
   usd_per_1m_output: 1.4
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2026-12-10'
-- model: Qwen/Qwen3.8-27B
-  provider: Chutes
-  usd_per_1m_input: 0.034
-  usd_per_1m_output: 1.44
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
@@ -120,14 +120,6 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-10'
 - model: Qwen/Qwen3.8-27B
-  provider: Ionstream
-  usd_per_1m_input: 0.04
-  usd_per_1m_output: 1.95
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2026-12-10'
-- model: Qwen/Qwen3.8-27B
   provider: PrimeIntellect
   usd_per_1m_input: 0.06
   usd_per_1m_output: 1.95
@@ -168,15 +160,15 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-10'
 - model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
-  usd_per_1m_input: 0.234
-  usd_per_1m_output: 2.145
+  provider: Parasail
+  usd_per_1m_input: 0.24
+  usd_per_1m_output: 2.2
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-10'
 - model: Qwen/Qwen3.8-27B
-  provider: Parasail
+  provider: PrimeIntellect
   usd_per_1m_input: 0.24
   usd_per_1m_output: 2.2
   quantization: fp8
