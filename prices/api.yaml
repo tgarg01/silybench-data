@@ -120,6 +120,14 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-19'
 - model: Qwen/Qwen3.8-27B
+  provider: Inferact vLLM
+  usd_per_1m_input: 0.14
+  usd_per_1m_output: 1.6
+  quantization: nvfp4
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2026-12-19'
+- model: Qwen/Qwen3.8-27B
   provider: DeepInfra
   usd_per_1m_input: 0.15
   usd_per_1m_output: 1.875
@@ -129,8 +137,8 @@ offers:
   fetched_at: '2026-12-19'
 - model: Qwen/Qwen3.8-27B
   provider: PrimeIntellect
-  usd_per_1m_input: 0.06
-  usd_per_1m_output: 1.95
+  usd_per_1m_input: 0.059
+  usd_per_1m_output: 1.901
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
@@ -168,15 +176,15 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-19'
 - model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
-  usd_per_1m_input: 0.227
-  usd_per_1m_output: 2.077
+  provider: Parasail
+  usd_per_1m_input: 0.24
+  usd_per_1m_output: 2.2
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-19'
 - model: Qwen/Qwen3.8-27B
-  provider: Parasail
+  provider: PrimeIntellect
   usd_per_1m_input: 0.24
   usd_per_1m_output: 2.2
   quantization: fp8
