@@ -137,8 +137,8 @@ offers:
   fetched_at: '2026-12-21'
 - model: Qwen/Qwen3.8-27B
   provider: PrimeIntellect
-  usd_per_1m_input: 0.06
-  usd_per_1m_output: 1.95
+  usd_per_1m_input: 0.059
+  usd_per_1m_output: 1.916
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
@@ -176,15 +176,15 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-21'
 - model: Qwen/Qwen3.8-27B
-  provider: Parasail
-  usd_per_1m_input: 0.24
-  usd_per_1m_output: 2.2
+  provider: PrimeIntellect
+  usd_per_1m_input: 0.235
+  usd_per_1m_output: 2.155
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2026-12-21'
 - model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
+  provider: Parasail
   usd_per_1m_input: 0.24
   usd_per_1m_output: 2.2
   quantization: fp8
