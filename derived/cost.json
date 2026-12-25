@@ -31,12 +31,12 @@
       "provider": "vast",
       "gpu_type": "H100-80GB",
       "provisioning": "on-demand",
-      "usd_per_gpu_hour": 2.3656,
+      "usd_per_gpu_hour": 2.5838,
       "min_gpus": 1,
       "product": "H100 SXM, marketplace median",
       "source": "https://console.vast.ai/api/v0/bundles/",
       "checked_at": "2026-12-25",
-      "notes": "median of 8 verified rentable 1x offers; marketplace prices move daily"
+      "notes": "median of 6 verified rentable 1x offers; marketplace prices move daily"
     },
     {
       "provider": "nebius",
@@ -729,11 +729,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.15914428689270316,
-          "usd_per_1m_total_tokens": 0.017682698543633687,
-          "usd_per_1k_requests": 0.020370468722266003
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.1738235578598945,
+          "usd_per_1m_total_tokens": 0.01931372865109939,
+          "usd_per_1k_requests": 0.022249415406066494
         },
         {
           "provider": "runpod",
@@ -860,11 +860,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.04350727064293038,
-          "usd_per_1m_total_tokens": 0.038673129460382566,
-          "usd_per_1k_requests": 0.044551445138360714
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.04752032714203734,
+          "usd_per_1m_total_tokens": 0.04224029079292208,
+          "usd_per_1k_requests": 0.04866081499344624
         },
         {
           "provider": "runpod",
@@ -991,11 +991,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.1798777046549053,
-          "usd_per_1m_total_tokens": 0.08993885232745265,
-          "usd_per_1k_requests": 0.368389539133246
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.1964694002736491,
+          "usd_per_1m_total_tokens": 0.09823470013682455,
+          "usd_per_1k_requests": 0.4023693317604333
         },
         {
           "provider": "runpod",
@@ -1122,11 +1122,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.8350852682094733,
-          "usd_per_1m_total_tokens": 0.049122662835851365,
-          "usd_per_1k_requests": 0.4275636573232503
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.9121124940816863,
+          "usd_per_1m_total_tokens": 0.053653676122452136,
+          "usd_per_1k_requests": 0.4670015969698234
         },
         {
           "provider": "runpod",
@@ -1253,11 +1253,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.039723911501439696,
-          "usd_per_1m_total_tokens": 0.019861955750719848,
-          "usd_per_1k_requests": 0.005084660672184281
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.04338799566174327,
+          "usd_per_1m_total_tokens": 0.021693997830871635,
+          "usd_per_1k_requests": 0.005553663444703139
         },
         {
           "provider": "runpod",
@@ -1384,11 +1384,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.04519480700865545,
-          "usd_per_1m_total_tokens": 0.022597403504327724,
-          "usd_per_1k_requests": 0.005784935297107898
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.049363519761990174,
+          "usd_per_1m_total_tokens": 0.024681759880995087,
+          "usd_per_1k_requests": 0.006318530529534742
         },
         {
           "provider": "runpod",
@@ -1515,11 +1515,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.21775375773211733,
-          "usd_per_1m_total_tokens": 0.02419486197023526,
-          "usd_per_1k_requests": 0.02787248098971102
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.23783909334978218,
+          "usd_per_1m_total_tokens": 0.026426565927753578,
+          "usd_per_1k_requests": 0.03044340394877212
         },
         {
           "provider": "runpod",
@@ -1646,11 +1646,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.04932511861281464,
-          "usd_per_1m_total_tokens": 0.04384454987805746,
-          "usd_per_1k_requests": 0.05050892145952219
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.05387480616832535,
+          "usd_per_1m_total_tokens": 0.04788871659406698,
+          "usd_per_1k_requests": 0.05516780151636516
         },
         {
           "provider": "runpod",
@@ -1777,11 +1777,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 0.2334584237047711,
-          "usd_per_1m_total_tokens": 0.11672921185238555,
-          "usd_per_1k_requests": 0.4781228517473712
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 0.25499233816722505,
+          "usd_per_1m_total_tokens": 0.12749616908361253,
+          "usd_per_1k_requests": 0.522224308566477
         },
         {
           "provider": "runpod",
@@ -1908,11 +1908,11 @@
           "product": "H100 SXM, marketplace median",
           "source": "https://console.vast.ai/api/v0/bundles/",
           "checked_at": "2026-12-25",
-          "usd_per_hour": 2.3656,
-          "usd_per_month": 1726.89,
-          "usd_per_1m_output_tokens": 1.3101458892731614,
-          "usd_per_1m_total_tokens": 0.07706740525136244,
-          "usd_per_1k_requests": 0.6707946953078586
+          "usd_per_hour": 2.5838,
+          "usd_per_month": 1886.17,
+          "usd_per_1m_output_tokens": 1.430992115617177,
+          "usd_per_1m_total_tokens": 0.08417600680101042,
+          "usd_per_1k_requests": 0.7326679631959946
         },
         {
           "provider": "runpod",
