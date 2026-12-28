@@ -15,6 +15,7 @@ Qwen/Qwen3.8-27B,Darkbloom,0.035,1.5,fp4,262144,https://openrouter.ai/qwen/qwen3
 Qwen/Qwen3.8-27B,Reka,0.2,1.5,fp8,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
 Qwen/Qwen3.8-27B,Chutes,0.075,1.56,fp8,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
 Qwen/Qwen3.8-27B,Inferact vLLM,0.14,1.6,nvfp4,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
+Qwen/Qwen3.8-27B,Doubleword,0.18,1.8,fp8,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
 Qwen/Qwen3.8-27B,DeepInfra,0.15,1.875,fp8,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
 Qwen/Qwen3.8-27B,PrimeIntellect,0.06,1.95,fp8,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
 Qwen/Qwen3.8-27B,Wafer,0.06,1.96,fp8,262144,https://openrouter.ai/qwen/qwen3.8-27b/providers,2026-12-28,
