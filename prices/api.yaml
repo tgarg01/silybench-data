@@ -48,14 +48,6 @@ offers:
   fetched_at: '2026-09-25'
   notes: 4B-16B size-tier price (Standard tier)
 - model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
-  usd_per_1m_input: 0.029
-  usd_per_1m_output: 0.956
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2027-01-01'
-- model: Qwen/Qwen3.8-27B
   provider: StreamLake
   usd_per_1m_input: 0.175
   usd_per_1m_output: 1.05
@@ -64,24 +56,8 @@ offers:
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2027-01-01'
 - model: Qwen/Qwen3.8-27B
-  provider: PrimeIntellect
-  usd_per_1m_input: 0.118
-  usd_per_1m_output: 1.078
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2027-01-01'
-- model: Qwen/Qwen3.8-27B
   provider: Doubleword
-  usd_per_1m_input: 0.1
-  usd_per_1m_output: 1.22
-  quantization: fp8
-  context_length: 262144
-  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
-  fetched_at: '2027-01-01'
-- model: Qwen/Qwen3.8-27B
-  provider: Doubleword
-  usd_per_1m_input: 0.14
+  usd_per_1m_input: 0.11
   usd_per_1m_output: 1.24
   quantization: fp8
   context_length: 262144
@@ -91,6 +67,22 @@ offers:
   provider: CoreWeave
   usd_per_1m_input: 0.2
   usd_per_1m_output: 1.25
+  quantization: fp8
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2027-01-01'
+- model: Qwen/Qwen3.8-27B
+  provider: Doubleword
+  usd_per_1m_input: 0.15
+  usd_per_1m_output: 1.29
+  quantization: fp8
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2027-01-01'
+- model: Qwen/Qwen3.8-27B
+  provider: PrimeIntellect
+  usd_per_1m_input: 0.04
+  usd_per_1m_output: 1.299
   quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
@@ -116,6 +108,14 @@ offers:
   usd_per_1m_input: 0.2
   usd_per_1m_output: 1.45
   quantization: fp4
+  context_length: 262144
+  source: https://openrouter.ai/qwen/qwen3.8-27b/providers
+  fetched_at: '2027-01-01'
+- model: Qwen/Qwen3.8-27B
+  provider: PrimeIntellect
+  usd_per_1m_input: 0.16
+  usd_per_1m_output: 1.465
+  quantization: fp8
   context_length: 262144
   source: https://openrouter.ai/qwen/qwen3.8-27b/providers
   fetched_at: '2027-01-01'
